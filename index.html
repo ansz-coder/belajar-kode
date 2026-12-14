@@ -1,34 +1,18 @@
 <!DOCTYPE html>
 <html>
-<head>
-  <title>Latihan Kotak Const & Logika If</title>
-  <style>
-    body { font-family: sans-serif; background: #0D4D36; color: white; text-align: center; padding: 40px; }
-    .kartu { background: #166649; padding: 24px; border-radius: 14px; max-width: 400px; margin: auto; }
-    button { background: #D4AF37; color: black; font-weight: bold; font-size: 16px; padding: 12px 20px; border: none; border-radius: 8px; cursor: pointer; margin-top: 12px; }
-  </style>
-</head>
 <body>
-  <div class="kartu">
-    <h2>Cek Status Aki</h2>
-    <p id="info">Klik tombol untuk mengecek tegangan</p>
-    <button onclick="cekTegangan()">Cek Aki Sekarang</button>
-  </div>
+
+  <h1>HALO SELAMAT PAGI</h1>
+
+  <button onclick="tampilkanPesan()">Klik Saya</button>
+
+  <p id="pesanBaru"></p>
 
   <script>
-    function cekTegangan() {
-      
-      const voltase = 10
-
-      
-      if (voltase >= 13.5) {
-        document.getElementById("info").innerText = "Voltase " + voltase + "V: Aki Penuh / Sedang Di-charge!";
-      } else if (voltase >= 11.5) {
-        document.getElementById("info").innerText = "Voltase " + voltase + "V: Aki Normal, Perlu Di-charge.";
-      } else {
-        document.getElementById("info").innerText = "Voltase " + voltase + "V: Bahaya! Aki Drop Parah.";
-      }
+    function tampilkanPesan() {
+      document.getElementById("pesanBaru").innerText = "Semoga hari ini lancar dan menyenangkan!";
     }
   </script>
+
 </body>
 </html>
