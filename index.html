@@ -1,22 +1,33 @@
 <!DOCTYPE html>
 <html>
 <head>
-  <title>Latihan Kode Pertama</title>
+  <title>Latihan Kotak Const & Logika If</title>
   <style>
-    /* INI BAGIAN CSS (MENGATUR WARNA & TAMPILAN) */
     body { font-family: sans-serif; background: #0D4D36; color: white; text-align: center; padding: 40px; }
-    button { background: #D4AF37; color: black; font-size: 18px; padding: 12px 24px; border: none; border-radius: 8px; cursor: pointer; }
+    .kartu { background: #166649; padding: 24px; border-radius: 14px; max-width: 400px; margin: auto; }
+    button { background: #D4AF37; color: black; font-weight: bold; font-size: 16px; padding: 12px 20px; border: none; border-radius: 8px; cursor: pointer; margin-top: 12px; }
   </style>
 </head>
 <body>
-  <!-- INI BAGIAN HTML (KERANGKA TULISAN & TOMBOL) -->
-  <h1 id="judul">Halo, Selamat Datang di Tempat Latihan!</h1>
-  <button onclick="ubahTulisan()">Klik Tombol Ini</button>
+  <div class="kartu">
+    <h2>Cek Status Aki</h2>
+    <p id="info">Klik tombol untuk mengecek tegangan</p>
+    <button onclick="cekTegangan()">Cek Aki Sekarang</button>
+  </div>
 
   <script>
-    // INI BAGIAN JAVASCRIPT (OTAK & AKSI SAAT TOMBOL DIKLIK)
-    function ubahTulisan() {
-      document.getElementById("judul").innerText = "Berhasil! Ini Dijalankan oleh JavaScript 🎉";
+    function cekTegangan() {
+      // 1. INI KOTAK "const" (Coba ubah angka 13.8 ini nanti, misalnya jadi 3.9 atau 12.6!)
+      const voltase = 13.8;
+
+      // 2. INI LOGIKA "if ... else" (Jika... Maka...)
+      if (voltase >= 13.5) {
+        document.getElementById("info").innerText = "Voltase " + voltase + "V: Aki Penuh / Sedang Di-charge!";
+      } else if (voltase >= 11.5) {
+        document.getElementById("info").innerText = "Voltase " + voltase + "V: Aki Normal, Perlu Di-charge.";
+      } else {
+        document.getElementById("info").innerText = "Voltase " + voltase + "V: Bahaya! Aki Drop Parah.";
+      }
     }
   </script>
 </body>
