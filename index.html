@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Latihan Kode Pertama</title>
+  <style>
+    /* INI BAGIAN CSS (MENGATUR WARNA & TAMPILAN) */
+    body { font-family: sans-serif; background: #0D4D36; color: white; text-align: center; padding: 40px; }
+    button { background: #D4AF37; color: black; font-size: 18px; padding: 12px 24px; border: none; border-radius: 8px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <!-- INI BAGIAN HTML (KERANGKA TULISAN & TOMBOL) -->
+  <h1 id="judul">Halo, Selamat Datang di Tempat Latihan!</h1>
+  <button onclick="ubahTulisan()">Klik Tombol Ini</button>
+
+  <script>
+    // INI BAGIAN JAVASCRIPT (OTAK & AKSI SAAT TOMBOL DIKLIK)
+    function ubahTulisan() {
+      document.getElementById("judul").innerText = "Berhasil! Ini Dijalankan oleh JavaScript 🎉";
+    }
+  </script>
+</body>
+</html>
